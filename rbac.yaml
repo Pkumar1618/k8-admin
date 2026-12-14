@@ -60,7 +60,7 @@ metadata:
   # "namespace" omitted since ClusterRoles are not namespaced
   name: expense
 rules:
-- apiGroups: ["rbac.authorization.k8s.io"]
+- apiGroups: [""]
   #
   # at the HTTP level, the name of the resource for accessing Secret
   # objects is "secrets"
