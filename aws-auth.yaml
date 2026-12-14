@@ -11,6 +11,11 @@ data:
       - expense-trainee
       userarn: arn:aws:iam::113461833008:user/ravikumar
       username: ravikumar
+    - groups:
+      - expense-admin
+      userarn: arn:aws:iam::113461833008:user/venkatesh
+      username: venkatesh
+
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-14T04:51:02Z"
