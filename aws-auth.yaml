@@ -1,0 +1,21 @@
+apiVersion: v1
+data:
+  mapRoles: |
+    - rolearn: arn:aws:iam::113461833008:role/eksctl-expense-1-nodegroup-expense-NodeInstanceRole-qXC8pwmeoRAP
+      groups:
+      - system:bootstrappers
+      - system:nodes
+      username: system:node:{{EC2PrivateDNSName}}
+  mapUsers: |
+    - groups:
+      - expense-trainee
+      userarn: arn:aws:iam::113461833008:user/ravikumar
+      username: ravikumar
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-12-14T04:51:02Z"
+  name: aws-auth
+  namespace: kube-system
+  # resourceVersion: "1213" we have to remove. it will create new version.
+  uid: 0664dbcf-f1aa-4639-9e1b-896ed0685f42
+
