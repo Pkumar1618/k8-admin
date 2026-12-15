@@ -60,7 +60,7 @@ metadata:
   # "namespace" omitted since ClusterRoles are not namespaced
   name: expense
 rules:
-- apiGroups: [""]
+- apiGroups: [""] # this core API
   #
   # at the HTTP level, the name of the resource for accessing Secret
   # objects is "secrets"
